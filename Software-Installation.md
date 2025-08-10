@@ -5,7 +5,7 @@ This guide covers the complete software setup for the Visual Gesture Control sys
 ## System Requirements
 
 ### Operating System
-- **Ubuntu 18.04+** (recommended)
+- **Ubuntu 24.04.2** (recommended)
 - **Windows 10/11** (with WSL2 for best compatibility)
 - **macOS 10.15+**
 
